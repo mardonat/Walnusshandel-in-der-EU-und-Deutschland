@@ -68,19 +68,19 @@ beeinflusst sein.
 
 Fig.1: Preisentwicklung für Walnüsse mit und ohne Schale seit dem Jahr 2010 für importierte Ware.
 
-Die importierte Menge nach Deutschland hat sich im Verlauf der Zeit erhöht. Die Erhöhung ist aber nur bei Ware ohne Schale zu beobachten, wo der jährlicher Improt verfünffacht wurde. Der IMport von Ware mit Schlae blieb annähernd konstant.
-Dieses Muster ist auf EU-Ebene nicht zu erkennen.
+Die importierte Menge nach Deutschland hat sich im Verlauf der Zeit erhöht. Die Erhöhung ist vor allem bei Ware ohne Schale zu beobachten, wo sich der jährlicher Improt verfünffacht hat. Der Import von Ware mit Schale blieb annähernd konstant.
+Dieses Muster ist auf EU-Ebene nicht zu beobachten.
 
 <img src="https://github.com/mardonat/Walnusshandel-in-der-EU-und-Deutschland/blob/main/images/walnuss_extra_eu_importe_deutschland_eu.png" width="700" />
 
 Fig.2: Importierte Ware nach Deutschland und EU im Verlauf der Zeit für Walnüsse mit Schale und ohne Schale.
 
 
-Der importierte Ware kommt aus verschiedenen Ländern in unterschiedlichen Mengen. Zudem unterscheiden sich die Länder im Anteil an exportierter Ware mit Schale und ohne Schale. Deutschland exportiert zudem aus Ware in Länder. Es wird vorallem Ware ohne Schale exportiert. Das Diagramm (Fig.3) gibt auskunft über den warenstrom nach und aus deutschland für das Kalenderjahr 2025.
+Die importierten Waren kommen aus verschiedenen Ländern in unterschiedlichen Mengen. Zudem unterscheiden sich die Länder im Anteil an exportierter Ware mit Schale und ohne Schale. Deutschland exportiert zudem Ware in andere Länder, wobei es sich vorallem um Ware ohne Schale handelt. Das Diagramm (Fig.3) gibt Auskunft über den Warenstrom nach und aus Deutschland für das Kalenderjahr 2025.
 
 <img src="https://github.com/mardonat/Walnusshandel-in-der-EU-und-Deutschland/blob/main/images/shankey_2025_germany.png" width="700" />
 
-Fig.3: Sankey Diagram der importierten und exportierten Ware Walnüsse mit Schale und ohne Schale für das Kalenderjahr 2025.
+Fig.3: Sankey Diagramm der importierten und exportierten Waren Walnüsse mit Schale und ohne Schale für das Kalenderjahr 2025.
 
 
 
