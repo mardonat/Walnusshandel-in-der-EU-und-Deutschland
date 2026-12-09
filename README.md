@@ -16,11 +16,11 @@ Das BMEL dokumentiert die Versorgungsbilanzen nur gesammelt für Schalenobst (Su
 Für Deutschland enden die genannten detaillierten Produktionsangaben zu Walnüssen nach dem Jahr 2002. Im Jahr 2000 wurden 11'000 Walnussbäume gemeldet mit einer Produktion von 200t, mit einem mittleren Ertrag von 27.2 kg/Baum. Die Erträge schwankten zwischen den Jahren mit 17.5, 11.7, 21.2, 21.9 kg/Baum für die Jahre 1996 - 1999 [3].
 
 # Datengrundlagen
-[1 - AMI, 2026_11_26_AMI_OG-3073 (abgerufen am 09.12.2026)]
+[1]  AMI, 2026_11_26_AMI_OG-3073 (abgerufen am 09.12.2026)
 
-[2 -  Nussbilanz BLE (abgerufen am 09.12.2026)](https://www.ble.de/SharedDocs/Pressemitteilungen/DE/2025/251212_Nuesse.html)
+[2] -  Nussbilanz BLE (abgerufen am 09.12.2026)(https://www.ble.de/SharedDocs/Pressemitteilungen/DE/2025/251212_Nuesse.html)
 
-[3 - AMI, 2022_10_20_AMI_OL-I-453 (abgerufen am 09.12.2026)]
+[3]  AMI, 2022_10_20_AMI_OL-I-453 (abgerufen am 09.12.2026)
 
 ## Fragestellungen
 
