@@ -16,10 +16,14 @@ Für Deutschland enden die genannten detaillierten Produktionsangaben zu Walnüs
 
 # Datengrundlagen
 [1] AMI, 2026_11_26_AMI_OG-3073 (abgerufen am 09.12.2026)
+
 [2] Nussbilanz BLE (abgerufen am 09.12.2026)(https://www.ble.de/SharedDocs/Pressemitteilungen/DE/2025/251212_Nuesse.html)
+
 [3] AMI, 2022_10_20_AMI_OL-I-453 (abgerufen am 09.12.2026)
+
 [4] AMI, (AMI, 206_06_18_AMI_OG-3027) (abgerufen am 09.12.2026)
-[5] BMLE - Versorgunsbilanzen 2025 - Tabelle 4041100 (https://www.bmel-statistik.de/ernaehrung/ versorgungsbilanzen/obst-gemuese-zitrusfruechte-schalen-und-trockenobst)
+
+[5] BMLE - Versorgunsbilanzen 2025 - Tabelle 4041100 (https://www.bmel-statistik.de/ernaehrung/versorgungsbilanzen/obst-gemuese-zitrusfruechte-schalen-und-trockenobst)
 
 
 
