@@ -50,7 +50,7 @@ werden, da die Schale einen Teil des Gewichts ausmacht.
 
 ## Kennzahlen und wichtige Einschränkungen
 
-
+ 
 
 Der als Preis dargestellte Wert wird aus Handelswert und Handelsmenge
 berechnet:
@@ -63,6 +63,11 @@ Dieser Wert ist ein **Handelseinheitswert**, kein zwingend beobachteter
 Markt- oder Verkaufspreis. Er kann unter anderem durch Unterschiede bei
 Qualität, Sorte, Lieferbedingungen und Zusammensetzung der gehandelten Ware
 beeinflusst sein.
+<img src="https://github.com/mardonat/Walnusshandel-in-der-EU-und-Deutschland/blob/main/images/eu_walnuss_importpreise.png" width="1000" />
+
+Fig.1: Preisentwicklung für Walnüsse mit und ohne Schale seit dem Jahr 2010 für importierte Ware.
+
+
 
 ### Deutschland-Grafik
 
