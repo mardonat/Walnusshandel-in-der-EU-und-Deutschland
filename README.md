@@ -56,10 +56,10 @@ Der als Preis dargestellte Wert wird aus Handelswert und Handelsmenge
 berechnet:
 
 $$
-\text{Einheitswert in €/kg} = \frac{\text{Handelswert in €}}{\text{Handelsmenge in kg}}
+\text{Importpreis in €/kg} = \frac{\text{Handelswert in €}}{\text{Handelsmenge in kg}}
 $$
 
-Dieser Wert ist ein **Handelseinheitswert**, kein zwingend beobachteter
+Der Importpreis ist ein **Handelseinheitswert** und kein beobachteter
 Markt- oder Verkaufspreis. Er kann unter anderem durch Unterschiede bei
 Qualität, Sorte, Lieferbedingungen und Zusammensetzung der gehandelten Ware
 beeinflusst sein.
@@ -68,35 +68,14 @@ beeinflusst sein.
 
 Fig.1: Preisentwicklung für Walnüsse mit und ohne Schale seit dem Jahr 2010 für importierte Ware.
 
+Die importierte Menge nach Deutschland hat sich im Verlauf der Zeit erhöht. Die Erhöhung ist aber nur bei Ware ohne Schale zu beobachten, wo der jährlicher Improt verfünffacht wurde. Der IMport von Ware mit Schlae blieb annähernd konstant.
+Dieses Muster ist auf EU-Ebene nicht zu erkennen.
 
+<img src="https://github.com/mardonat/Walnusshandel-in-der-EU-und-Deutschland/blob/main/images/walnuss_extra_eu_importe_deutschland_eu.png" width="700" />
 
-### Deutschland-Grafik
-
-Die Deutschland-Auswertung verwendet Deutschland als Meldeland und
-unterscheidet Importe und Exporte. Die Auswahl und Summierung der
-Handelspartner beeinflusst die Ergebnisse. Eurostat kann neben einzelnen
-Ländern auch Partneraggregate ausweisen; diese sollten nicht gleichzeitig
-mit den dazugehörigen Länderwerten gezählt werden.
-
-### Sankey-Grafik
-
-Die Sankey-Grafik fasst Importe in einem gemeinsamen Pool zusammen und zeigt
-anschließend Exporte sowie einen rechnerischen Rest. **Importe minus Exporte
-sind kein direkt gemessener Verbrauch oder Eigenkonsum.** Für eine
-Verbrauchsbilanz wären weitere Größen, zum Beispiel inländische Erzeugung
-und Lagerveränderungen, zu berücksichtigen.
-
-Die Darstellung zeigt außerdem keine nachgewiesene physische Weiterleitung
-derselben Ware von bestimmten Importpartnern zu bestimmten Exportzielen.
-Sie ist eine vereinfachte Visualisierung von Handelsdaten.
+Fig.2: Importierte Ware nach Deutschland und EU im Verlauf der Zeit für Walnüsse mit Schale und ohne Schale.
 
 
 
 
 
-## Nutzung und Rechte
-
-Dieses Repository enthält das Notebook, nicht die heruntergeladenen
-Rohdaten. Die Weitergabe von Daten, Berichten oder Materialien Dritter kann
-eigenen Nutzungsbedingungen unterliegen. Eine Lizenz für das Notebook würde
-nicht automatisch Rechte an diesen Drittmaterialien einschließen.
