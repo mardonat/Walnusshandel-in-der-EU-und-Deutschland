@@ -10,10 +10,17 @@ ersetzt keine vollständige Versorgungsbilanz.
 
 ## Kontext
 Pro Jahr werden in Deutschland rund 5.8 kg Schalenobst konsumiert. Davon machen rund 22% Erdnüsse, 18% Mandeln, 13% Haselnüsse, 11% Cashews, 10% Walnüsse, 9% Pistazien und 17 Sonstiges aus [1].
-Für Deutschland werden für 2024/25 ein jährlicher Konsum von rund 560 Gramm Walnüsse pro Person genannt[2].
+Für Deutschland werden für 2024/25 ein jährlicher Konsum von rund 560 Gramm Walnüsse pro Person genannt [2].
 Die Zahl der Nussanbaubetriebe stieg von etwa 500 im Jahr 2015 auf 830 im Jahr 2024, während die Anbaufläche von rund 700 auf 1.600 Hektar zunahm [2]. Der Öko-Walnussanbau in Deutschland im Jahr 2022 wurde auf 372 ha durchgeführt. In der EU27 wurde die Walnusanbaufläche von 2015 bis 2024 um 5k ha erweitert (enstrpicht 5.1%).
 Das BMEL dokumentiert die Versorgungsbilanzen nur gesammelt für Schalenobst (Summe aller Walnüsse, Haselnüsse, Mandeln, Paranüsse, Cashewnüsse, Pistazien, Esskastanien, Erdnüsse (nicht zur Ölgewinnung), Kokosnüsse und andere Schalenfrüchte inkl. Mischungen). Für die Saison 2024/2025 lag die Einfuhr von Schalenobst bei 710 kt, Ausfuhr bei 218 kt, Inlandsverwendung 492 kt, Marktverluste bei 10 kt und der Verbrauch bei 482 kt [3].
 Für Deutschland enden die genannten detaillierten Produktionsangaben zu Walnüssen nach dem Jahr 2002. Im Jahr 2000 wurden 11'000 Walnussbäume gemeldet mit einer Produktion von 200t, mit einem mittleren Ertrag von 27.2 kg/Baum. Die Erträge schwankten zwischen den Jahren mit 17.5, 11.7, 21.2, 21.9 kg/Baum für die Jahre 1996 - 1999 [3].
+
+# Datengrundlagen
+[1 - AMI, 2026_11_26_AMI_OG-3073 (abgerufen am 09.12.2026)]
+
+[2 -  Nussbilanz BLE (abgerufen am 09.12.2026)](https://www.ble.de/SharedDocs/Pressemitteilungen/DE/2025/251212_Nuesse.html)
+
+[3 - AMI, 2022_10_20_AMI_OL-I-453 (abgerufen am 09.12.2026)]
 
 ## Fragestellungen
 
