@@ -9,7 +9,7 @@ Die Auswertung ist explorativ. Sie beschreibt gemeldete Handelsdaten und
 ersetzt keine vollständige Versorgungsbilanz.
 
 ## Kontext
-Pro Jahr 2025 wurden in Deutschland rund 5.8 kg Schalenobst konsumiert [5]. Davon machen rund 22% Erdnüsse, 18% Mandeln, 13% Haselnüsse, 11% Cashews, 10% Walnüsse, 9% Pistazien und 17 Sonstiges aus [1].
+Pro Person wurde im Jahr 2025 in Deutschland rund 5.8 kg Schalenobst konsumiert [5]. Davon machen rund 22% Erdnüsse, 18% Mandeln, 13% Haselnüsse, 11% Cashews, 10% Walnüsse, 9% Pistazien und 17 Sonstiges aus [1].
 Für Deutschland werden für 2024/25 ein jährlicher Konsum von rund 560 Gramm Walnüsse pro Person genannt [2].
 Die Zahl der Nussanbaubetriebe stieg von etwa 500 im Jahr 2015 auf 830 im Jahr 2024, während die Anbaufläche von rund 700 auf 1.600 Hektar zunahm [2]. Der Öko-Walnussanbau in Deutschland im Jahr 2022 wurde auf 372 ha durchgeführt [3]. In der EU27 wurde die Walnusanbaufläche von 2015 bis 2024 um 5k ha erweitert (enstrpicht 5.1%) [4]. Das BMEL dokumentiert die Versorgungsbilanzen nur gesammelt für Schalenobst (Summe aller Walnüsse, Haselnüsse, Mandeln, Paranüsse, Cashewnüsse, Pistazien, Esskastanien, Erdnüsse (nicht zur Ölgewinnung), Kokosnüsse und andere Schalenfrüchte inkl. Mischungen). Für die Saison 2024/2025 lag die Einfuhr von Schalenobst bei 710 kt, Ausfuhr bei 218 kt, Inlandsverwendung 492 kt, Marktverluste bei 10 kt und der Verbrauch bei 482 kt [5].
 Für Deutschland enden die genannten detaillierten Produktionsangaben zu Walnüssen nach dem Jahr 2002. Für das Jahr 2000 wurden 11'000 Walnussbäume gemeldet mit einer Produktion von insgesamt 200t, mit einem mittleren Ertrag von 27.2 kg/Baum [6]. Die Erträge schwankten zwischen den Jahren mit 17.5, 11.7, 21.2, 21.9 kg/Baum für die Jahre 1996 - 1999.
@@ -74,6 +74,13 @@ Dieses Muster ist auf EU-Ebene nicht zu erkennen.
 <img src="https://github.com/mardonat/Walnusshandel-in-der-EU-und-Deutschland/blob/main/images/walnuss_extra_eu_importe_deutschland_eu.png" width="700" />
 
 Fig.2: Importierte Ware nach Deutschland und EU im Verlauf der Zeit für Walnüsse mit Schale und ohne Schale.
+
+
+Der importierte Ware kommt aus verschiedenen Ländern in unterschiedlichen Mengen. Zudem unterscheiden sich die Länder im Anteil an exportierter Ware mit Schale und ohne Schale. Deutschland exportiert zudem aus Ware in Länder. Es wird vorallem Ware ohne Schale exportiert. Das Diagramm (Fig.3) gibt auskunft über den warenstrom nach und aus deutschland für das Kalenderjahr 2025.
+
+<img src="https://github.com/mardonat/Walnusshandel-in-der-EU-und-Deutschland/blob/main/images/shankey_2025_germany.png" width="700" />
+
+Fig.3: Sankey Diagram der importierten und exportierten Ware Walnüsse mit Schale und ohne Schale für das Kalenderjahr 2025.
 
 
 
