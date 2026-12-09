@@ -1,4 +1,4 @@
-# Walnuss-Handel in Deutschland
+## Walnuss-Handel in Deutschland
 
 Dieses Notebook untersucht den Außenhandel mit Walnüssen anhand von
 Eurostat-Comext-Daten. Es lädt Handelsdaten zu Walnüssen mit und ohne Schale
@@ -14,7 +14,7 @@ Für Deutschland werden für 2024/25 ein jährlicher Konsum von rund 560 Gramm W
 Die Zahl der Nussanbaubetriebe stieg von etwa 500 im Jahr 2015 auf 830 im Jahr 2024, während die Anbaufläche von rund 700 auf 1.600 Hektar zunahm [2]. Der Öko-Walnussanbau in Deutschland im Jahr 2022 wurde auf 372 ha durchgeführt [3]. In der EU27 wurde die Walnusanbaufläche von 2015 bis 2024 um 5k ha erweitert (enstrpicht 5.1%) [4]. Das BMEL dokumentiert die Versorgungsbilanzen nur gesammelt für Schalenobst (Summe aller Walnüsse, Haselnüsse, Mandeln, Paranüsse, Cashewnüsse, Pistazien, Esskastanien, Erdnüsse (nicht zur Ölgewinnung), Kokosnüsse und andere Schalenfrüchte inkl. Mischungen). Für die Saison 2024/2025 lag die Einfuhr von Schalenobst bei 710 kt, Ausfuhr bei 218 kt, Inlandsverwendung 492 kt, Marktverluste bei 10 kt und der Verbrauch bei 482 kt [5].
 Für Deutschland enden die genannten detaillierten Produktionsangaben zu Walnüssen nach dem Jahr 2002. Für das Jahr 2000 wurden 11'000 Walnussbäume gemeldet mit einer Produktion von insgesamt 200t, mit einem mittleren Ertrag von 27.2 kg/Baum [6]. Die Erträge schwankten zwischen den Jahren mit 17.5, 11.7, 21.2, 21.9 kg/Baum für die Jahre 1996 - 1999.
 
-# Datengrundlagen
+## Datengrundlagen
 [1] AMI, 2026_11_26_AMI_OG-3073 (abgerufen am 09.12.2026)
 
 [2] Nussbilanz BLE (abgerufen am 09.12.2026)(https://www.ble.de/SharedDocs/Pressemitteilungen/DE/2025/251212_Nuesse.html)
@@ -63,7 +63,8 @@ Dieser Wert ist ein **Handelseinheitswert**, kein zwingend beobachteter
 Markt- oder Verkaufspreis. Er kann unter anderem durch Unterschiede bei
 Qualität, Sorte, Lieferbedingungen und Zusammensetzung der gehandelten Ware
 beeinflusst sein.
-<img src="https://github.com/mardonat/Walnusshandel-in-der-EU-und-Deutschland/blob/main/images/eu_walnuss_importpreise.png" width="1000" />
+
+<img src="https://github.com/mardonat/Walnusshandel-in-der-EU-und-Deutschland/blob/main/images/eu_walnuss_importpreise.png" width="700" />
 
 Fig.1: Preisentwicklung für Walnüsse mit und ohne Schale seit dem Jahr 2010 für importierte Ware.
 
