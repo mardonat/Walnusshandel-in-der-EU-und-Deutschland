@@ -18,6 +18,8 @@ Die Zahl der Nussanbaubetriebe (alle Arten von Nüssen) stieg von etwa 500 im Ja
 
 <img src="https://github.com/mardonat/Walnusshandel-in-der-EU-und-Deutschland/blob/main/images/Walnussflaechen_22_17_aenderung.png" width="700" />
 Fig.1: Walnussanbaufläche und Anzahl der Betriebe je Bundesland. In Klammern steht die Veränderung der Fläche [%] im Vergleich zum Jahr 2017.
+
+
 ## Datengrundlagen
 [1] AMI, 2026_11_26_AMI_OG-3073 (abgerufen am 09.12.2026)
 
